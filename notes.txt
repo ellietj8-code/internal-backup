@@ -1,0 +1,7 @@
+VOID Fragment Recovery Protocol
+
+Status: ENCRYPTED
+Location: config.dat
+Encryption: XOR cipher (single byte key)
+Key derivation: Standard VOID protocol
+Marker: ::4
